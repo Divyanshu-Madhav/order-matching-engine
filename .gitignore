@@ -1,0 +1,50 @@
+# Build
+build/
+cmake-build-*/
+engine/build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Go
+api/bin/
+websocket-server/bin/
+redis-bridge/bin/
+fix-gateway/bin/
+*.test
+*.out
+coverage.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+# Local run state (created by `make run-local`)
+.run/
+
+# Env
+.env
+.env.local
+
+# OS junk
+Thumbs.db
